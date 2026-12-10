@@ -25,6 +25,7 @@ Two words are anagrams if they contain the **same letters with the same multipli
 ```py
 key = "".join(sorted(word))
 groups[key].append(word)
+```
 
 2) Frequency-Count Key (better when L is large)
 	•	Key idea: use a 26-length tuple of character counts (assuming lowercase a–z) or a full Counter for Unicode.
@@ -32,10 +33,12 @@ groups[key].append(word)
 	•	Avoids the per-word sort when strings are long.
 
 
+```py
 freq = [0]*26
 for ch in word: freq[ord(ch)-97] += 1
 key = tuple(freq)
 groups[key].append(word)
+```
 
 ⚙️ Normalization Choices
 	•	Case sensitivity: Decide whether "Eat" and "tea" are the same group.

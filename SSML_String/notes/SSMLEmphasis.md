@@ -21,6 +21,7 @@ It affects **intonation and prominence**, making the enclosed text stand out.
   <emphasis level="strong">This is strongly emphasized.</emphasis> 
   <emphasis level="reduced">This is softened.</emphasis>
 </speak>
+```
 
 
 🔊 Output (approximate):
